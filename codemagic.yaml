@@ -14,7 +14,7 @@ workflows:
       enable_ytuhd:
         description: "Integrate YTUHD"
         type: boolean
-        default: true
+        default: false
 
       enable_yq:
         description: "Integrate YouQuality"
@@ -185,7 +185,7 @@ workflows:
 
           # Input variables
           YOUPIP="true"
-          YTUHD="true"
+          YTUHD=${{ inputs.enable_ytuhd }}"
           YQ="true"
           RYD="true"
           YTABC="${{ inputs.enable_ytabc }}"
