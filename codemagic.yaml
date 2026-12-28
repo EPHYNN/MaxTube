@@ -191,7 +191,7 @@ workflows:
           YTABC="${{ inputs.enable_ytabc }}"
           DEMC="${{ inputs.enable_demc }}"
           YTWEAKS="${{ inputs.enable_ytweaks }}"
-          GONERINO="${{ inputs.enable_gonerino }}"
+          GONERINO="true"
           YOUSPEED="${{ inputs.enable_youspeed }}"
           YTLCM="${{ inputs.enable_ytlcm }}"
           VOLUMEBOOST="${{ inputs.enable_VolumeBoostYT }}"
