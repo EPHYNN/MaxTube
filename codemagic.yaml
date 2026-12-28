@@ -195,7 +195,7 @@ workflows:
           YOUSPEED="true"
           YTLCM="true"
           VOLUMEBOOST="true"
-          YOUGETCAPTION="true"
+          YOUGETCAPTION="${{ inputs.enable_YouGetCaption }}"
           YTPF="true"
           YTPFBETA="${{ inputs.enable_ytpfBETA }}"
           YCQ="true"
