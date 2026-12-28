@@ -583,7 +583,7 @@ workflows:
           DISPLAY_NAME="${{ inputs.display_name }}"
           BUNDLE_ID="${{ inputs.bundle_id }}"
 
-          GH_REPO=EPHYNN/MaxTube"
+          GH_REPO="EPHYNN/MaxTube"
 
           # -----------------------------------------------------
           # Download and validate IPA
