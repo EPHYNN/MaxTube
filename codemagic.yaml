@@ -44,7 +44,7 @@ workflows:
       enable_gonerino:
         description: "Integrate Gonerino (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_youspeed:
         description: "Integrate YouSpeed (MaxTube)"
