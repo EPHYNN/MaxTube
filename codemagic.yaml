@@ -185,7 +185,7 @@ workflows:
 
           # Input variables
           YOUPIP="true"
-          YTUHD=${{ inputs.enable_ytuhd }}"
+          YTUHD="false"
           YQ="true"
           RYD="true"
           YTABC="${{ inputs.enable_ytabc }}"
