@@ -190,7 +190,7 @@ workflows:
           RYD="true"
           YTABC="${{ inputs.enable_ytabc }}"
           DEMC="true"
-          YTWEAKS=""true"
+          YTWEAKS="true"
           GONERINO="true"
           YOUSPEED="true"
           YTLCM=""true"
