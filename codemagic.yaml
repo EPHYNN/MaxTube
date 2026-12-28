@@ -319,7 +319,7 @@ workflows:
           else
             echo "Downloading YouTube Plus version $TWEAK_VERSION..."
 
-            YTPLUS_URL="https://github.com/EPHYNN/MaxTube/releases/download/YTPlusVersions/com.dvntm.ytlite_${TWEAK_VERSION}_iphoneos-arm.deb"
+            YTPLUS_URL="https://github.com/Mark02-2012/MaxTube/releases/download/YTPlusVersions/com.dvntm.ytlite_${TWEAK_VERSION}_iphoneos-arm.deb"
 
             curl --fail --location --retry 3 \
               "$YTPLUS_URL" \
