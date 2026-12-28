@@ -9,22 +9,22 @@ workflows:
       enable_youpip:
         description: "Integrate YouPiP"
         type: boolean
-        default: false
+        default: true
 
       enable_ytuhd:
         description: "Integrate YTUHD"
         type: boolean
-        default: false
+        default: true
 
       enable_yq:
         description: "Integrate YouQuality"
         type: boolean
-        default: false
+        default: true
 
       enable_ryd:
         description: "Integrate Return YouTube Dislikes"
         type: boolean
-        default: false
+        default: true
 
       enable_ytabc:
         description: "Integrate YTABConfig"
@@ -34,12 +34,12 @@ workflows:
       enable_demc:
         description: "Integrate DontEatMyContent"
         type: boolean
-        default: false
+        default: true
 
       enable_ytweaks:
         description: "Integrate YTweaks (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_gonerino:
         description: "Integrate Gonerino (MaxTube)"
@@ -49,17 +49,17 @@ workflows:
       enable_youspeed:
         description: "Integrate YouSpeed (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_ytlcm:
         description: "Integrate YTLowContrastMode (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_VolumeBoostYT:
         description: "Integrate VolumeBoostYT (not compatible with iOS 15; MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_YouGetCaption:
         description: "Integrate YouGetCaption (MaxTube)"
@@ -69,7 +69,7 @@ workflows:
       enable_ytpf:
         description: "Integrate YTPlaybackFix (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_ytpfBETA:
         description: "Integrate YTPlaybackFix beta (MaxTube)"
@@ -79,22 +79,22 @@ workflows:
       enable_ycq:
         description: "Integrate YouChooseQuality (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_ys:
         description: "Integrate YouShare (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_youloop:
         description: "Integrate YouLoop (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_youmute:
         description: "Integrate YouMute (MaxTube)"
         type: boolean
-        default: false
+        default: true
 
       enable_ytlocalqueue:
         description: "Integrate YTLocalQueue (MaxTube)"
@@ -184,24 +184,24 @@ workflows:
           cd "$CM_BUILD_DIR"
 
           # Input variables
-          YOUPIP="${{ inputs.enable_youpip }}"
-          YTUHD="${{ inputs.enable_ytuhd }}"
-          YQ="${{ inputs.enable_yq }}"
-          RYD="${{ inputs.enable_ryd }}"
+          YOUPIP="true"
+          YTUHD="true"
+          YQ="true"
+          RYD="true"
           YTABC="${{ inputs.enable_ytabc }}"
-          DEMC="${{ inputs.enable_demc }}"
-          YTWEAKS="${{ inputs.enable_ytweaks }}"
+          DEMC="true"
+          YTWEAKS=""true"
           GONERINO="true"
-          YOUSPEED="${{ inputs.enable_youspeed }}"
-          YTLCM="${{ inputs.enable_ytlcm }}"
-          VOLUMEBOOST="${{ inputs.enable_VolumeBoostYT }}"
-          YOUGETCAPTION="${{ inputs.enable_YouGetCaption }}"
-          YTPF="${{ inputs.enable_ytpf }}"
+          YOUSPEED="true"
+          YTLCM=""true"
+          VOLUMEBOOST="true"
+          YOUGETCAPTION="true"
+          YTPF="true"
           YTPFBETA="${{ inputs.enable_ytpfBETA }}"
-          YCQ="${{ inputs.enable_ycq }}"
-          YS="${{ inputs.enable_ys }}"
-          YOULOOP="${{ inputs.enable_youloop }}"
-          YOUMUTE="${{ inputs.enable_youmute }}"
+          YCQ="true"
+          YS="true"
+          YOULOOP="true"
+          YOUMUTE="true"
           YTLOCALQUEUE="${{ inputs.enable_ytlocalqueue }}"
 
           TWEAK_VERSION="${{ inputs.tweak_version }}"
